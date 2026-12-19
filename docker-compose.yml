@@ -1,0 +1,64 @@
+services:
+
+  api:
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: ecommerce-intelligence:1.0
+
+    container_name: ecommerce-api
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    environment:
+      LOG_LEVEL: INFO
+
+    volumes:
+      - ./datasets/processed:/app/datasets/processed:ro
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"
+
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+    restart: unless-stopped
+
+  dashboard:
+
+    image: ecommerce-intelligence:1.0
+
+    container_name: ecommerce-dashboard
+
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - dashboard/app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    environment:
+      API_URL: http://api:8000
+
+    volumes:
+      - ./datasets/processed:/app/datasets/processed:ro
+
+    depends_on:
+      api:
+        condition: service_healthy
+
+    restart: unless-stopped

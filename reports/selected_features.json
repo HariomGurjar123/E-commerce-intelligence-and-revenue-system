@@ -1,0 +1,21 @@
+[
+    "recency",
+    "frequency",
+    "monetary",
+    "avg_order_value",
+    "max_order_value",
+    "min_order_value",
+    "spending_std",
+    "total_products",
+    "avg_products_per_order",
+    "total_freight",
+    "avg_delivery_days",
+    "avg_delivery_delay",
+    "avg_installments",
+    "weekend_purchase_ratio",
+    "customer_tenure",
+    "active_period",
+    "avg_purchase_interval",
+    "monthly_purchase_rate",
+    "is_repeat_customer"
+]

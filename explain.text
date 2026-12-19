@@ -1,0 +1,13 @@
+1. What is a TOML file?
+
+TOML stands for Tom's Obvious, Minimal Language. It is a configuration file format used to define project settings, dependencies, package information, 
+and build configurations. In Python projects, we commonly use pyproject.toml to manage project metadata and packaging configurations."
+
+2. What is -e in pip install -e .?
+
+-e stands for editable installation. It installs a local Python project in editable mode, which means changes made to the source code are reflected 
+without reinstalling the package. It is useful during development when we frequently modify our project code."
+
+3.Interview point: Correlation does not mean causation.(from statistical analysisi file )
+
+If product price and freight cost are correlated, that doesn't prove that higher prices cause higher freight costs.

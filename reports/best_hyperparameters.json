@@ -1,0 +1,17 @@
+{
+    "XGBoost": {
+        "model__subsample": 1.0,
+        "model__reg_lambda": 1,
+        "model__reg_alpha": 0.1,
+        "model__n_estimators": 100,
+        "model__min_child_weight": 3,
+        "model__max_depth": 2,
+        "model__learning_rate": 0.03,
+        "model__gamma": 1,
+        "model__colsample_bytree": 1.0
+    },
+    "LogisticRegression": {
+        "model__C": 0.01,
+        "model__class_weight": null
+    }
+}

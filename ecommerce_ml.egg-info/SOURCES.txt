@@ -1,0 +1,8 @@
+pyproject.toml
+ecommerce_ml.egg-info/PKG-INFO
+ecommerce_ml.egg-info/SOURCES.txt
+ecommerce_ml.egg-info/dependency_links.txt
+ecommerce_ml.egg-info/requires.txt
+ecommerce_ml.egg-info/top_level.txt
+src/__init__.py
+src/data_loader.py

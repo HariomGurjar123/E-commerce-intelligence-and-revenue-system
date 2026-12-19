@@ -1,0 +1,413 @@
+Day 1
+
+
+===========================================================================================
+Day 2
+1. What is EDA and why do we perform it?
+2. What is the difference between univariate and bivariate analysis?
+3. What is the difference between mean and median?
+4. What is skewness?
+5. What is kurtosis?
+6. What is an outlier?
+7. Explain the IQR method.
+8. What is the difference between Pearson and Spearman correlation?
+9. What does a correlation of -0.85 mean?
+10. Why should we not blindly remove outliers?
+
+===========================================================================================
+
+Day 5
+1. What is RFM analysis?	        
+=> RFM is a customer behaviour analysis technique that evaluates customers based on recency, 
+   frequency and monetary value.
+
+2. What is a cutoff date?	            
+=> A cutoff date defines the point in time before which historical information is used to
+   generate features.
+
+3. What is feature aggregation?	        
+=> Feature aggregation combines multiple records into meaningful summary features using
+   statistical operations.
+
+4. What is a derived feature?	        
+=> A derived feature is a new feature calculated from existing features.
+
+5. What is temporal data leakage?	    
+=> Temporal data leakage occurs when future information is used to predict past events.
+
+6. Why use customer_unique_id?	        
+=> It identifies the same customer across multiple orders in the Olist dataset.
+
+7. Why create customer-level features?	
+=> Because our prediction objective is customer behaviour rather than individual transactions.
+
+
+===========================================================================================
+Day 6
+
+1. What is target engineering?	
+=> Target engineering is the process of creating output variables from raw data based on a 
+   business objective.
+
+2. What is target leakage?	
+=> Target leakage occurs when information related to the future outcome is incorrectly included 
+   in the input features.
+
+3. What is class imbalance?	
+=> Class imbalance occurs when one class has significantly more observations than another class.
+
+4. What is a prediction window?	
+=> A prediction window is the future time period for which a model predicts an outcome.
+
+5. What is a zero-inflated target?	
+=> It is a target variable containing a disproportionately large number of zero values.
+
+6. Why is accuracy misleading for imbalanced data?	
+=> A model can achieve high accuracy by predicting the majority class while failing to 
+   identify minority-class observations.
+
+7. Why avoid random splitting in temporal data?	
+=> Random splitting can introduce future information into training and produce unrealistic
+   performance estimates.
+
+8. What is a two-part model?	
+=> It combines a classification model that predicts event probability with a regression model that
+   predicts the expected amount when the event occurs.
+
+   
+===========================================================================================
+
+Day 7
+
+Question	Interview-ready answer
+
+1. What is temporal splitting?	
+=> Temporal splitting divides data chronologically so that models learn from past observations
+   and are evaluated on future observations.
+
+2. What is data preprocessing?	
+=> Data preprocessing transforms raw data into a suitable format for machine learning.
+
+3. Why fit the scaler only on training data?	
+=> To prevent information from validation and testing data from leaking into model training.
+
+4. What is RobustScaler?	
+=> RobustScaler scales numerical features using the median and interquartile range, making it 
+   less sensitive to outliers.
+
+5. What is ColumnTransformer?	
+=> ColumnTransformer applies different preprocessing techniques to different groups of features.
+
+6. What is a Pipeline?	
+=> A pipeline combines multiple preprocessing and modeling steps into a single reusable workflow.
+
+7. What is a temporal snapshot?	
+=> A snapshot represents the information available at a specific point in time.
+
+===========================================================================================
+Day 8
+
+1  .What is a baseline model?	
+=> A simple reference model used to measure the effectiveness of more advanced models.
+
+2  .What is class imbalance?	
+=> A situation where one class contains significantly more samples than another class.
+
+3  .What is class weighting?	
+=> A technique that assigns different importance to classes during model training.
+
+4  .Class weighting vs SMOTE?	
+=> Class weighting modifies the loss function, while SMOTE generates synthetic minority-class samples.
+
+5  .Why is accuracy misleading?	
+=> A model can achieve high accuracy by predicting only the majority class.
+
+6  .What is a classification threshold?	
+=> A decision boundary used to convert predicted probabilities into class labels.
+
+7  .Why use Average Precision?	
+
+=> It summarizes precision-recall performance and is particularly useful for imbalanced classification.
+
+===========================================================================================
+Day 9 
+
+
+1. What is bagging?	
+=> An ensemble technique that trains multiple models on bootstrap samples and combines their predictions.
+
+2. Why does Random Forest reduce overfitting?	
+=> It combines multiple diverse trees, reducing the variance associated with individual decision trees.
+
+3. Why is scaling unnecessary for trees?	
+=> Tree-based algorithms split data using feature thresholds rather than distance calculations.
+
+4. What is feature importance?	
+=> A measure of how much a feature contributes to a model's predictive performance or
+   splitting decisions, depending on the method.
+
+5. What is permutation importance?	
+=> A technique that measures feature importance by shuffling feature values and observing
+   the decrease in model performance.
+
+===========================================================================================
+Day 10
+
+What is scale_pos_weight?	
+An XGBoost parameter that controls the relative importance of positive-class samples during training.
+
+What is decision_function()?	
+A method that returns continuous decision scores representing a sample's position relative
+to a decision boundary.
+
+
+===========================================================================================
+
+Day 11
+
+1. What is class imbalance?	
+=> A situation where one class contains significantly more samples than another class.
+
+2. What is SMOTE?	
+=> An oversampling technique that generates synthetic minority-class samples using nearest-neighbour interpolation.
+
+3. Oversampling vs SMOTE?	
+=> Random Oversampling duplicates existing samples, while SMOTE generates synthetic samples.
+
+4. What is undersampling?	
+=> A technique that reduces the number of majority-class samples to improve class balance.
+
+5. Why apply SMOTE after splitting?	
+=> Applying SMOTE before splitting can introduce data leakage and produce overly optimistic evaluation results.
+
+6. Why scale before SMOTE?	
+=> SMOTE uses distance calculations, so scaling prevents large-valued features from dominating neighbour selection.
+
+7. Does SMOTE always improve performance?	
+=> No. It can introduce noise, unrealistic samples and overfitting.
+
+8. Class weighting vs SMOTE?	
+=> Class weighting changes the importance of training errors, while SMOTE changes the training data distribution.
+
+9. Why is accuracy misleading?	
+=> A model can achieve high accuracy by predicting only the m ajority class.
+
+10. Which metrics are suitable for imbalanced classification ?	
+=> Precision, recall, F1-score, Average Precision and ROC-AUC.
+
+===========================================================================================
+
+Day 12
+
+
+1.  What is feature engineering?	
+=>  The process of creating or transforming features to improve model performance.
+
+2.  What is feature selection?	
+=>  The process of selecting relevant features and removing unnecessary or redundant features.
+
+3.  What is Variance Threshold?	
+=>  An unsupervised feature selection technique that removes features with variance below or 
+    equal to a specified threshold.
+
+4.  What is Mutual Information?	
+=>  A statistical measure that quantifies the dependency between two variables.
+
+5.  Correlation vs Mutual Information?	
+=>  Pearson correlation measures linear relationships, while Mutual Information can capture 
+    linear and nonlinear dependencies.
+
+6.  What is SelectKBest?	
+=>  A feature selection technique that selects the top K features using a specified scoring function.
+
+7.  Why perform feature selection after splitting?	
+=>  To prevent validation or test information from influencing feature selection.
+
+8.  What is feature ablation?	
+=>  An experimental technique that measures the contribution of features by systematically 
+    adding or removing them.
+
+9.  Feature selection vs PCA?	
+=>  Feature selection retains original features, while PCA creates new components from 
+    combinations of original features.
+
+10. Does feature selection always improve performance?	
+=>  No. Removing features may also remove useful predictive information.
+
+===========================================================================================
+
+Day 13
+
+=> What is hyperparameter tuning ?
+=> The process of finding suitable hyperparameter values to improve model generalization.
+
+=> What is GridSearchCV?	
+=> A technique that evaluates every specified hyperparameter combination using cross-validation.
+
+=> What is RandomizedSearchCV?	
+=> A technique that evaluates randomly sampled hyperparameter combinations using cross-validation.
+
+=> Why use cross-validation?	
+=> To evaluate model performance across multiple data splits and estimate generalization.
+
+=> Why use temporal cross-validation?	
+=> To preserve chronological order and prevent future information from influencing past predictions.
+
+=> What is regularization?	
+=> A technique that penalizes model complexity to reduce overfitting.
+
+=> L1 vs L2 regularization?	
+=> L1 penalizes absolute weights and can make weights zero. L2 penalizes squared weights and generally shrinks them.
+
+=> What is gamma in XGBoost?	
+=> The minimum loss reduction required to make an additional tree split.
+
+=> What is min_child_weight?	
+=> The minimum sum of instance Hessian weights required in a child node.
+
+=> Why use Average Precision for tuning?	
+
+=> It evaluates positive-class ranking performance and is informative for highly imbalanced classification.
+
+=> Why should we not tune on test data?	
+=> It introduces selection bias and makes the final evaluation unreliable.
+
+=> Does hyperparameter tuning always improve performance?	
+=> No. Performance also depends on data quality, feature relevance and the underlying predictive signal.
+
+
+===========================================================================================
+
+classification end Question
+
+4. How to explain this project in an interview
+=> I developed a customer repeat-purchase prediction system using historical e-commerce transactions.
+   I compared multiple machine learning algorithms using temporal cross-validation and selected 
+   Logistic Regression. Despite severe class imbalance, the model achieved a Lift@10% of 2.0 on 
+   unseen test data, identifying twice as many repeat customers as expected from random targeting.
+
+===========================================================================================
+
+Day 15
+
+Regression end Question
+
+I implemented and compared multiple regression algorithms, including Linear Regression, Ridge,
+Lasso, ElasticNet, Random Forest and XGBoost. I also implemented a two-part model combining
+classification and regression. Due to extreme target sparsity and limited predictive signals, 
+the models failed to outperform the mean baseline on validation RMSE. This helped me understand 
+the importance of baseline evaluation, feature quality and business-specific metrics.
+
+
+===========================================================================================
+
+Day 16
+
+1. What is unsupervised learning?	
+=> A machine learning approach that discovers patterns in data without labelled targets.
+
+2. How does K-Means work?	
+=> It iteratively assigns observations to the nearest centroid and updates centroids to 
+   minimize within-cluster squared distances.
+
+3. Why use K-Means++?	
+=> It provides better initial centroid selection and reduces poor initialization.
+
+4. What is inertia?	
+=> The sum of squared distances between observations and their assigned cluster centroids.
+
+5. What is silhouette score?	
+=> A metric measuring how similar an observation is to its own cluster compared with other clusters.
+
+6. What is hierarchical clustering?	
+=> A clustering technique that creates nested groups represented through a hierarchy.
+
+7. What is Ward linkage?	
+=> A linkage method that minimizes the increase in within-cluster variance during merging.
+
+8. What is PCA?	
+=> A dimensionality reduction technique that transforms correlated features into orthogonal
+   principal components ordered by explained variance.
+
+9. Why use MiniBatchKMeans?	
+=> It updates centroids using small batches, making clustering faster on large datasets.
+
+10. Why is scaling necessary?	
+=> Distance-based algorithms can otherwise be dominated by features with larger numerical scales.
+
+I developed a customer segmentation system using RFM analysis and additional customer behaviour
+features. I compared K-Means and Hierarchical Clustering using Silhouette, Davies-Bouldin and 
+Calinski-Harabasz scores. I selected K-Means with four clusters and segmented more than 66,000 
+customers. I also used PCA for visualization and identified a high-value inactive customer 
+segment responsible for approximately 59% of historical customer spending.
+
+
+===========================================================================================
+
+Day 17
+
+1. What is SHAP?	
+=> An explainability technique that measures individual feature contributions to model predictions.
+
+2. SHAP vs feature importance?	
+=> Traditional feature importance usually measures global importance, while SHAP provides both
+   global and local explanations.
+
+3. What is model inference?	
+=> Using a trained model to generate predictions on new data.
+
+4. What is model serialization?	
+=> Saving a trained model so it can be loaded and reused without retraining.
+
+5. Why use joblib?	
+=> It efficiently serializes Python objects, particularly models containing NumPy arrays.
+
+6. What is model caching?	
+=> Keeping loaded models in memory to avoid repeated disk operations.
+
+7. Why modularize ML code?	
+=> To improve maintainability, reusability, testing and deployment.
+
+8. Why save the preprocessing pipeline?	
+=> To ensure inference data receives the same transformations used during training.
+
+9. Training vs inference?	
+=> Training learns model parameters, while inference uses those learned parameters to generate predictions.
+
+10. Why use logging?	
+=>  To monitor application behaviour, track errors and simplify debugging.
+
+===========================================================================================
+
+day 18 
+fastapi
+
+
+1. What is FastAPI?	
+=> A high-performance Python framework for building REST APIs with automatic validation and documentation.
+
+2. What is Pydantic?	
+=> A Python library that validates and serializes data using type annotations.
+
+3. What is Uvicorn?	
+=> An ASGI server used to run asynchronous Python web applications.
+
+4. What is Swagger?	
+=> An interactive interface for documenting and testing REST APIs.
+
+5. Why load ML models during startup?	
+=> To avoid repeatedly loading models from disk and reduce inference latency.
+
+6. Why use APIRouter?	
+=> To organize endpoints into reusable and maintainable modules.
+
+7. Why use synchronous def for prediction routes?	
+=> Our ML inference operations are synchronous. FastAPI runs synchronous route handlers in a
+   thread pool instead of directly blocking the event loop.
+
+8. What is TestClient?	
+=> A testing utility that allows HTTP requests against a FastAPI application without starting
+   an external server.
+
+9. Why separate inference and API logic?	
+=> To improve maintainability, testability and reusability.
