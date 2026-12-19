@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+.venv/
+mlenv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Datasets
+datasets/raw/
+datasets/processed/*
+
+# Required deployment datasets
+!datasets/processed/serving_customers.csv
+!datasets/processed/customer_segments.csv
+
+# Logs
+logs/
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
