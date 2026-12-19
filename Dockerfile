@@ -27,6 +27,8 @@ COPY dashboard/ ./dashboard/
 COPY artifacts/ ./artifacts/
 COPY reports/ ./reports/
 COPY streamlit/ ./.streamlit/
+COPY datasets/processed/serving_customers.csv ./datasets/processed/
+COPY datasets/processed/customer_segments.csv ./datasets/processed/
 
 RUN useradd --create-home appuser && \
     chown -R appuser:appuser /app

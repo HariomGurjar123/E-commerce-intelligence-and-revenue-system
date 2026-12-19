@@ -5,20 +5,24 @@
 venv/
 .venv/
 mlenv/
+env/
 
-__pycache__/
 **/__pycache__/
 *.pyc
-
 .pytest_cache/
 .ipynb_checkpoints/
 
 notebooks/
-datasets/
 logs/
-
 .vscode/
 .idea/
 
 .env
 .env.*
+.streamlit/secrets.toml
+
+datasets/raw/
+datasets/processed/*
+
+!datasets/processed/serving_customers.csv
+!datasets/processed/customer_segments.csv
