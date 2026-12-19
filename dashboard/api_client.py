@@ -8,7 +8,7 @@ API_URL = os.getenv(
     "http://127.0.0.1:8000"
 ).rstrip("/")
 
-TIMEOUT = 15
+TIMEOUT = 120
 
 
 def check_health():
